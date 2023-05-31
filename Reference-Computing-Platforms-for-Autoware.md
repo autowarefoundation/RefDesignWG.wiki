@@ -1,0 +1,1 @@
+This page lists the reference computing platforms for Autoware. 
