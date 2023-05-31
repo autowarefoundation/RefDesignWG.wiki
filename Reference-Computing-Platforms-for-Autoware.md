@@ -14,4 +14,6 @@ ADLINK solutions which are used for autonomous driving and tested by one or more
 | ROScube-59G | 8-core Arm® Cortex®-A78AE v8.2 | Nvidia Jetson AGX Orin | USB, Ethernet, M.2 NVME SSD, CAN, USIM, GMSL2 Camera support | 9~36VDC | N |
 | SOAFEE’s AVA AP1 | Ampere Altra ARMv8 | optional | CAN, USB, Ethernet, DIO, M.2 NVMe SSDs | 12 Volt | Y |
 
+Link to the company website: https://www.adlinktech.com/en/Connected-Autonomous-Vehicle-Solutions
+
 # Supported platforms for Autoware.auto (out of date and not maintained.)
