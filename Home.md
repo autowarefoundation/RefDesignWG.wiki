@@ -1,6 +1,9 @@
 Welcome to the Reference Design Working Group wiki!!
 
-Reference Designn WG is .....
+Reference Design WG is .....
+
+# wiki
+The wiki under autoware foundation is [here](https://github.com/autowarefoundation/autoware-projects/wiki/Autoware-Reference-Design-Working-Group), which should be merged with this page. 
 
 # Working group leaders
 - Leader
