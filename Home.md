@@ -10,7 +10,7 @@ The wiki under Autoware Foundation is [here](https://github.com/autowarefoundati
 - Stephen Li (Autocore)
 
 # Meeting minutes
-See the discussions with the [Meeting:reference_design_wg](https://github.com/autowarefoundation/autoware/labels/reference_design_wg) label 
+See the discussions with the [Meeting:reference_design_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+reference_design_wg%22) label 
 
 # Documents
 - Kick-off Presentation [link](https://github.com/autowarefoundation/RefDesignWG/blob/main/doc/ReferenceDesignWG-Kickoff-20230510.pptx)
