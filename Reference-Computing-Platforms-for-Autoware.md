@@ -13,10 +13,20 @@ ADLINK solutions which are used for autonomous driving and tested by one or more
 | ROScube-58G | Carmel ARMv8.2 2.26GHz | Nvidia Jetson AGX Xavier | USB, Ethernet, M.2 NVME SSD, CAN, USIM, GMSL2 Camera support | 9~36VDC | Y |
 | ROScube-59G | 8-core Arm® Cortex®-A78AE v8.2 | Nvidia Jetson AGX Orin | USB, Ethernet, M.2 NVME SSD, CAN, USIM, GMSL2 Camera support | 9~36VDC | N |
 | SOAFEE’s AVA AP1 | Ampere Altra ARMv8 | optional | CAN, USB, Ethernet, DIO, M.2 NVMe SSDs | 12 Volt | Y |
-| MVP-614A | Intel Core i7 9700E | optional | USB, Ethernet, DIO, USIM | 12~24VDC | Y |
-| MXC-664X-3E | Intel Xeon E-2276ME | optional | USB, Ethernet, DIO, USIM | 9~32VDC | Y |
+| MVP-614A | Intel® Core i7® 9700E | optional | USB, Ethernet, DIO, USIM | 12~24VDC | Y |
+| MXC-664X-3E | Intel® Xeon® E-2276ME | optional | USB, Ethernet, DIO, USIM | 9~32VDC | Y |
 
 
 Link to the company website: https://www.adlinktech.com/en/Connected-Autonomous-Vehicle-Solutions
+
+## Neousys Technology In-Vehicle Computer
+
+Neousys Technology solutions which are used for autonomous driving and tested by one or more community members are listed below:
+
+| Supported Products List | CPU | GPU | RAM, Interfaces | Environmental | Autoware Tested (Y/N) |
+| - | - | - | - | - | - |
+| Nuvo-7160GC | Intel® Core i7® 8700 | optional | USB, Ethernet, USIM | 8~35VDC | Y |
+
+Link to the company website: https:AVA-3510//www.neousys-tech.com/en/product/product-lines/edge-ai-gpu-computing
 
 # Supported platforms for Autoware.auto (out of date and not maintained.)
