@@ -27,6 +27,6 @@ Neousys Technology solutions which are used for autonomous driving and tested by
 | - | - | - | - | - | - |
 | Nuvo-7160GC | Intel® Core i7® 8700 | optional | USB, Ethernet, USIM | 8~35VDC | Y |
 
-Link to the company website: https:AVA-3510//www.neousys-tech.com/en/product/product-lines/edge-ai-gpu-computing
+Link to the company website: https://www.neousys-tech.com/en/product/product-lines/edge-ai-gpu-computing
 
 # Supported platforms for Autoware.auto (out of date and not maintained.)
