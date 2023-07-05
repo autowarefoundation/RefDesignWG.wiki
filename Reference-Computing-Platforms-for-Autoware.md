@@ -11,7 +11,7 @@ ADLINK solutions which are used for autonomous driving and tested by one or more
 | AVA-3510 | Intel® Xeon® E-2278GE | Dual RTX 5000 | 64GB RAM <br> CAN, USB, 10G Ethernet, DIO, Hot-Swap SSD, USIM | 9~36 VDC, MIL-STD-810H,ISO 7637-2 & SAE J1113-11 | Y |
 | SOAFEE’s AVA Developer Platform | Ampere Altra ARMv8 | optional | USB, Ethernet, DIO, M.2 NVMe SSDs | 110/220 AC | Y |
 | ROScube-58G | Carmel ARMv8.2 2.26GHz | Nvidia Jetson AGX Xavier | USB, Ethernet, M.2 NVME SSD, CAN, USIM, GMSL2 Camera support | 9~36VDC | Y |
-| ROScube-59G | 8-core Arm® Cortex®-A78AE v8.2 | Nvidia Jetson AGX Orin | USB, Ethernet, M.2 NVME SSD, CAN, USIM, GMSL2 Camera support | 9~36VDC | N |
+| ROScube-59G(To be verified) | 8-core Arm® Cortex®-A78AE v8.2 | Nvidia Jetson AGX Orin | USB, Ethernet, M.2 NVME SSD, CAN, USIM, GMSL2 Camera support | 9~36VDC | N |
 | SOAFEE’s AVA AP1 | Ampere Altra ARMv8 | optional | CAN, USB, Ethernet, DIO, M.2 NVMe SSDs | 12 Volt | Y |
 | MVP-614A | Intel® Core i7® 9700E | optional | USB, Ethernet, DIO, USIM | 12~24VDC | Y |
 | MXC-664X-3E | Intel® Xeon® E-2276ME | optional | USB, Ethernet, DIO, USIM | 9~32VDC | Y |
