@@ -57,4 +57,7 @@ Link to the company website: https://www.neousys-tech.com/en/product/product-lin
 | - | - | - | - | - | - | - | - |
 
 
+## ITRI Information and Communications Research Laboratories
+| Chassis Name | Computers | Sensors| Designed Speed | Supported Payload | Dimension | Autoware Tested (Y/N) | ODD | 
+| - | - | - | - | - | - | - | - |
 
