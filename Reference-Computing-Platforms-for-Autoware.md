@@ -50,4 +50,11 @@ Link to the company website: https://www.neousys-tech.com/en/product/product-lin
 | - | - | - | - | - | - | - | - |
 | eve autonomy | Intel x86_64, 6 cores, 12 threads, 2.8GHz, 16GB RAM, 2.5TFLOPS GPU, 256GB or more storage, 512GB or more for logging | Lidar (4: VLP-16(1), Livox Horizon(3)), GNSS (1), LTE Router (1) | 10 km/h | 500KG | 2244 x 1814 x 1106mm | Y | Cargo ODD |
 
+## Autocore
+- The AV platform was designed for research purposes. 
+
+| Chassis Name | Computers | Sensors| Designed Speed | Supported Payload | Dimension | Autoware Tested (Y/N) | ODD | 
+| - | - | - | - | - | - | - | - |
+
+
 
