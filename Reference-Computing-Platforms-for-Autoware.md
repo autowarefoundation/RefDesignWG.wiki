@@ -30,3 +30,14 @@ Neousys Technology solutions which are used for autonomous driving and tested by
 Link to the company website: https://www.neousys-tech.com/en/product/product-lines/edge-ai-gpu-computing
 
 # Supported platforms for Autoware.auto (out of date and not maintained.)
+
+# Tested or Supported Chassis for Autoware
+
+## PixMoving
+
+- PixKit - Autonomous Driving Development Kit: [link](https://www.pixmoving.com/pixkit)
+- Version 3.0 Manual [link](https://drive.google.com/file/d/1H6mt3YkX3hIU5Oe4PRM2_GCVCwe00kxP/view?usp=drive_link)
+
+| Chassis Name | Computers | Sensors| Designed Speed | Supported Payload | Dimension | Autoware Tested (Y/N) |
+| - | - | - | - | - | - | - |
+| PIXKit 3.0 | IPC | Lidar (1), GNSS (1), Camera(1), Router (1), Portable Monitor (1), 4G (1), RTK Service (1Y) | 40 km/h | 500KG | 2520 x 1680 x 630mm | Y |
