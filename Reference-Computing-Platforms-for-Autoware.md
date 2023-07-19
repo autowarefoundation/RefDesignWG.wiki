@@ -38,6 +38,16 @@ Link to the company website: https://www.neousys-tech.com/en/product/product-lin
 - PixKit - Autonomous Driving Development Kit: [link](https://www.pixmoving.com/pixkit)
 - Version 3.0 Manual [link](https://drive.google.com/file/d/1H6mt3YkX3hIU5Oe4PRM2_GCVCwe00kxP/view?usp=drive_link)
 
-| Chassis Name | Computers | Sensors| Designed Speed | Supported Payload | Dimension | Autoware Tested (Y/N) |
-| - | - | - | - | - | - | - |
-| PIXKit 3.0 | IPC | Lidar (1), GNSS (1), Camera(1), Router (1), Portable Monitor (1), 4G (1), RTK Service (1Y) | 40 km/h | 500KG | 2520 x 1680 x 630mm | Y |
+| Chassis Name | Computers | Sensors| Designed Speed | Supported Payload | Dimension | Autoware Tested (Y/N) | ODD | 
+| - | - | - | - | - | - | - | - |
+| PIXKit 3.0 | IPC | Lidar (1), GNSS (1), Camera(1), Router (1), Portable Monitor (1), 4G (1), RTK Service (1Y) | 40 km/h | 500KG | 2520 x 1680 x 630mm | Y | N/A |
+
+## eve autonomy
+- The following are the summary from the full document at this [link](https://docs.pilot.auto/en/reference-design/cargo-transport/case-study/eve-autonomy/software-specification). The update-to-information should be referred to the original post. 
+- [Cargo ODD](https://docs.pilot.auto/en/reference-design/cargo-transport/case-study/eve-autonomy/odd) is supported by this reference design. 
+
+| Chassis Name | Computers | Sensors| Designed Speed | Supported Payload | Dimension | Autoware Tested (Y/N) | ODD | 
+| - | - | - | - | - | - | - | - |
+| eve autonomy | Intel x86_64, 6 cores, 12 threads, 2.8GHz, 16GB RAM, 2.5TFLOPS GPU, 256GB or more storage, 512GB or more for logging | Lidar (4: VLP-16(1), Livox Horizon(3)), GNSS (1), LTE Router (1) | 10 km/h | 500KG | 2244 x 1814 x 1106mm | Y | Cargo ODD |
+
+
