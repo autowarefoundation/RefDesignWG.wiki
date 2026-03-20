@@ -8,6 +8,7 @@ The wiki under Autoware Foundation is [here](https://github.com/autowarefoundati
 # Working group leaders
 - Daniel Chi-Sheng Shih (National Taiwan University/Tier IV)
 - Stephen Li (Autocore)
+- CY Kuo (ZettaScale/ADLink)
 
 # Meeting minutes
 See the discussions with the [Meeting:reference_design_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+reference_design_wg%22) label 
